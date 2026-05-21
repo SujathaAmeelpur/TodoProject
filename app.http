@@ -1,0 +1,12 @@
+Get http://localhost:4000/todos
+
+###
+DELETE http://localhost:4000/todos/2
+
+###
+POST http://localhost:4000/todos/
+content-Type: application/json 
+
+{
+    "title" :  "TKR Business Man"
+}
